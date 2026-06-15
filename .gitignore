@@ -6,7 +6,10 @@ __pycache__/
 .pytest_cache/
 mempal.yaml
 .a5c/
-.claude/
+.claude/*
+# Keep the cloud SessionStart hook tracked so it runs in web sessions.
+!.claude/settings.json
+!.claude/hooks/
 .codex/
 .codex
 
